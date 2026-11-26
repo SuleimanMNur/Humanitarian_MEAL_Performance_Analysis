@@ -1,12 +1,12 @@
 # Humanitarian MEAL Performance Analysis: SQL Practice
 
 > **Note: fictional data for learning purposes.**
-> All data in this project are **synthetic (fictional)**. They were created for **educational and portfolio practice only** to demonstrate SQL analysis skills. The programme, households, sites and results do not represent real people, organisations or operations, and the findings must not be used for real decision-making.
+> All data in this project are **synthetic (fictional)**. They were created for educational and portfolio practice only to demonstrate SQL analysis skills. The programme, households, sites and results do not represent real people, organisations or operations, and the findings must not be used for real decision-making.
 
 ---
 
-# SELECT, WHERE AND ORDER BY
-# Q1: Count the rows in every sheet
+## SELECT, WHERE AND ORDER BY
+### Q1: Count the rows in every sheet
 ```sql
 SELECT 'beneficiaries' as sheet_name, COUNT(*) AS row_count FROM beneficiaries
 UNION ALL
@@ -31,7 +31,7 @@ SELECT 'project_budget', COUNT(*) FROM project_budget;
 
 ![Q1sqloutput.png](../charts/Q1sqloutput.png)
 
-# Q2: Households whose registration is still pending
+### Q2: Households whose registration is still pending
 ```sql
 SELECT household_id, site, household_size, registration_status, phone_number_verified, cash_assistance_status
 FROM beneficiaries
@@ -41,7 +41,7 @@ ORDER BY site, household_id;
 
 ![Q2sqlouput.png](../charts/Q2sqlouput.png)
 
-# Q3: Verified households that have not received cash
+### Q3: Verified households that have not received cash
 ```sql
 SELECT household_id, site, household_size, vulnerability_category, phone_number_verified
 FROM beneficiaries
@@ -51,7 +51,7 @@ ORDER BY site, household_id;
 ```
 ![Q3sqlouput.png](../charts/Q3sqlouput.png)
 
-# Q4:Cash payments delayed by more than 5 days
+### Q4:Cash payments delayed by more than 5 days
 ```sql
 SELECT distribution_id, household_id, site, delay_days, payment_provider, payment_note
 FROM cash_distributions
@@ -61,7 +61,7 @@ ORDER BY delay_days DESC, distribution_id;
 
 ![Q4sqlouput.png](../charts/Q4sqlouput.png)
 
-# Q5:Participants whose test score went down
+### Q5:Participants whose test score went down
 ```sql
 SELECT assessment_id, household_id, session_id, pre_test_score, post_test_score, improvement_score
 FROM pre_post_assessment
@@ -72,7 +72,7 @@ LIMIT 10;
 
 ![Q5sqlouput.png](../charts/Q5sqlouput.png)
 
-# Q6:PDM respondents who gave a low satisfaction score (1 or 2)
+### Q6:PDM respondents who gave a low satisfaction score (1 or 2)
 ```sql
 SELECT pdm_id, household_id, site, received_assistance, satisfaction_score, assistance_accessibility
 FROM pdm_survey
@@ -83,7 +83,7 @@ LIMIT 10;
 ![Q6sqlouput.png](../charts/Q6sqlouput.png)
 
 ## GROUP BY AND AGGREGATE FUNCTIONS
-# Q7:Households, people and average household size by site
+### Q7:Households, people and average household size by site
 ```sql
 SELECT site,
        COUNT(*) AS households,
@@ -95,7 +95,7 @@ ORDER BY households DESC;
 ```
 ![Q7sqlouput.png](../charts/Q7sqlouput.png)
 
-# Q8:Feedback categories with more than 20 entries (HAVING)
+### Q8:Feedback categories with more than 20 entries (HAVING)
 ```sql
 SELECT feedback_category,
        COUNT(*) AS entries
@@ -106,7 +106,7 @@ ORDER BY entries DESC;
 ```
 ![Q8sqlouput.png](../charts/Q8sqlouput.png)
 
-# Q9:Attendance status by site
+### Q9:Attendance status by site
 ```sql
 SELECT site,
        attendance_status,
@@ -117,7 +117,7 @@ ORDER BY site, attendance_status;
 ```
 ![Q9sqlouput.png](../charts/Q9sqlouput.png)
 
-# Q10:Satisfaction scores by site
+### Q10:Satisfaction scores by site
 ```sql
 SELECT site,
        COUNT(*) AS respondents,
@@ -132,7 +132,7 @@ ORDER BY avg_score DESC;
 ![Q10sqlouput.png](../charts/Q10sqlouput.png)
 
 ## JOINS (household_id AND session_id)
-# Q11: Connect each household to its cash payment
+### Q11: Connect each household to its cash payment
 ```sql
 SELECT b.household_id, b.site, b.vulnerability_category, c.distribution_id, c.amount_usd, c.delay_days
 FROM beneficiaries b
@@ -144,7 +144,7 @@ LIMIT 5;
 
 ![Q11sqlouput.png](../charts/Q11sqlouput.png)
 
-# Q12:Training attendance by topic (join on session_id)
+### Q12:Training attendance by topic (join on session_id)
 ```sql
 SELECT t.training_topic,
        COUNT(*) AS attendance_records,
@@ -158,7 +158,7 @@ ORDER BY attendance_records DESC, t.training_topic;
 
 ![Q12sqlouput.png](../charts/Q12sqlouput.png)
 
-# Q13:Average test scores by training topic
+### Q13:Average test scores by training topic
 ```sql
 SELECT t.training_topic,
        COUNT(*) AS participants,
