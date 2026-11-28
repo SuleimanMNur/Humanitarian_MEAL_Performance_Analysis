@@ -106,4 +106,4 @@ Economics Graduate | Junior Data Analyst | MEAL
 
 ---
 
-**Disclaimer:** All datasets and project results are fictional and created for learning and portfolio purposes. They do not represent actual NGO records or programme results.
+**Note:** All datasets and project results are fictional and created for learning and portfolio purposes. They do not represent actual NGO records or programme results.
