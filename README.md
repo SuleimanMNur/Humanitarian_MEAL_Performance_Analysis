@@ -1,87 +1,109 @@
-Humanitarian MEAL Performance Analysis – Doolow, Somalia
+# Humanitarian MEAL Performance Analysis – Doolow, Somalia
 
-About the Project
+## 1. About the Project
 
-I developed this project to practise working with humanitarian project data and improve my skills in Monitoring, Evaluation, Accountability and Learning (MEAL).
-The project is based on a fictional cash assistance and livelihood support programme for internally displaced households in Doolow, Somalia. It covers three locations: Kabasa, Qansaxley and Ladan, with a target of 500 households over a six-month period.
-I wanted to explore how data collected during project implementation can help us understand whether activities are reaching their targets, identify gaps and make better decisions.
+I developed this project to practise working with humanitarian programme data and improve my skills in Monitoring, Evaluation, Accountability and Learning (MEAL).
 
-What I Want to Explore
+The project is based on a fictional cash assistance and livelihood programme supporting internally displaced households in Doolow, Somalia.
 
-Through this project, I am working on questions such as:
+It covers three project sites:
 
-* How many targeted households actually received cash assistance?
-* How did the livelihood training perform against its target?
-* Did participants improve their knowledge after attending training?
-* Were there differences in project performance across the three sites?
-* What did households report through the Post-Distribution Monitoring (PDM) survey?
-* What types of feedback and complaints were recorded, and how many were resolved?
-* How did actual project expenditure compare with the planned budget?
+- Kabasa
+- Qansaxley
+- Ladan
 
-These questions will guide my analysis and help me practise turning raw data into useful findings.
+The programme targets 500 households over six months. The analysis explores how monitoring data can help track project performance, identify gaps and support decision-making.
 
-Project Information
+## 2. What I Want to Explore
 
-Item	Details
-Location	Doolow, Somalia
-Project duration	Six months
-Target population	500 IDP households
-Project sites	Kabasa, Qansaxley and Ladan
-Cash assistance target	500 households
-Households receiving cash	450
-Livelihood training target	300 participants
-Actual training participants	275
-Awareness session target	20
-Awareness sessions completed	12
+The project focuses on the following questions:
 
-The figures above belong to the fictional project scenario.
+- How many targeted households received cash assistance?
+- How did livelihood training perform against its target?
+- Did participants improve their knowledge after training?
+- How did performance differ across the three sites?
+- What did households report through the PDM survey?
+- What types of complaints were received and resolved?
+- How did actual expenditure compare with the planned budget?
 
-Datasets
+## 3. Project Information
 
-I prepared several related datasets to represent different parts of the project:
+| Item | Details |
+|---|---|
+| Location | Doolow, Somalia |
+| Duration | Six months |
+| Target population | 500 IDP households |
+| Project sites | Kabasa, Qansaxley and Ladan |
+| Cash assistance target | 500 households |
+| Households receiving cash | 450 |
+| Training target | 300 participants |
+| Actual training participants | 275 |
+| Awareness sessions planned | 20 |
+| Awareness sessions completed | 12 |
 
-Dataset	What it contains
-Beneficiaries	Household registration and basic information
-Cash_Distributions	Cash payment records
-Training_Sessions	Information about training activities
-Attendance	Training attendance records
-Pre_Post_Assessment	Participants’ scores before and after training
-Awareness_Activities	Community awareness sessions
-PDM_Survey	Feedback collected after cash distribution
-Feedback_Complaints	Feedback, complaints and their status
-Project_Budget	Planned and actual expenditure
-MEAL_Indicators	Project indicators and results
+## 4. Datasets
 
-I also included files for practising data quality checks and documenting identified issues.
+The project contains the following datasets:
 
-Tools I'm Using
+| Dataset | Description |
+|---|---|
+| Beneficiaries | Household registration and basic information |
+| Cash_Distributions | Cash payment records |
+| Training_Sessions | Training activities |
+| Attendance | Training attendance records |
+| Pre_Post_Assessment | Assessment scores before and after training |
+| Awareness_Activities | Community awareness sessions |
+| PDM_Survey | Post-Distribution Monitoring feedback |
+| Feedback_Complaints | Feedback, complaints and their status |
+| Project_Budget | Planned and actual expenditure |
+| MEAL_Indicators | Project indicators and results |
 
-I am working with the following tools:
+Additional files are included for data quality checks and documentation.
 
-* Excel: Checking data quality, cleaning data, calculating indicators, creating PivotTables and building a dashboard.
-* SQL: Organising datasets into database tables and practising queries and joins.
-* Python: Cleaning, analysing and visualising data using pandas, NumPy and Matplotlib.
-* GitHub: Keeping my code, documenting my progress and presenting the project.
+## 5. Tools and Technologies
 
-How I'm Approaching the Project
+| Tool | Purpose |
+|---|---|
+| Excel | Data cleaning, indicator calculations, PivotTables and dashboards |
+| SQL | Data queries, joins and performance analysis |
+| Python | Data cleaning, analysis and visualisation |
+| GitHub | Project documentation and version control |
 
-I'm developing the project in stages:
+**Python libraries:** pandas, NumPy and Matplotlib.
 
-* Preparing and understanding the datasets.
-* Checking data quality, including duplicates, missing values and inconsistent records.
-* Cleaning and organising the data.
-* Analysing project performance in Excel.
-* Building a database and analysing the data with SQL.
-* Using Python for further analysis and visualisation.
-* Writing a short report explaining the findings.
-* Publishing the completed work as part of my portfolio.
+## 6. Project Workflow
 
-What I Hope to Learn
+The project follows these stages:
 
-As an economics graduate developing my data analysis skills, I want to become more confident in working with real-world types of datasets.
-This project gives me an opportunity to practise data cleaning, indicator calculations, performance monitoring and reporting. It also helps me understand how Excel, SQL and Python can be used together to support MEAL work and evidence-based decisions.
+1. Prepare and understand the datasets.
+2. Check for missing values, duplicates and inconsistencies.
+3. Clean and organise the data.
+4. Analyse performance using Excel.
+5. Use SQL for queries, joins and indicator calculations.
+6. Conduct further analysis and visualisation using Python.
+7. Prepare a report summarising the findings.
+8. Publish the completed project on GitHub.
 
-Author: Suleiman Mohamed Nur
-Location: Somalia
+## 7. Learning Objectives
 
-Not:All the data used in this project are synthetic and created for learning purposes. They are not actual records or results from an NGO.
+As an Economics graduate developing my data analysis skills, I use this project to practise:
+
+- Data cleaning and validation.
+- MEAL indicator calculations.
+- Project performance monitoring.
+- SQL queries and data management.
+- Python-based data analysis.
+- Reporting and evidence-based decision-making.
+
+The project also helps me understand how different analytical tools can support humanitarian programme monitoring.
+
+## 8. Author
+
+**Suleiman Mohamed Nur**  
+Economics Graduate | Junior Data Analyst | MEAL
+
+**Location:** Somalia
+
+---
+
+**Disclaimer:** All datasets and project results are fictional and created for learning and portfolio purposes. They do not represent actual NGO records or programme results.
