@@ -16,8 +16,8 @@ Key results:
 - Learning: Average scores increased from 48 to 61.
 - Awareness: Only 12 of 20 planned sessions were conducted.
 - Satisfaction: Approximately 75% of recipients were satisfied.
-- Complaints: Around 75% were resolved.
-- Budget: 92% of the allocated budget was spent.
+- Complaints: 83% were resolved or closed(113 resolved, 53 closed out of 200, 9.5% in progress, and 7.5% referred).
+- Budget: 90% of the allocated budget was spent.
 
 ## 2. Methodology
 
@@ -45,11 +45,11 @@ Approximately 75% of recipients were satisfied, while 67% found assistance easy 
 
 **Complaints and Feedback**
 
-The database contained 147 complaints and requests. Around 75% were resolved, leaving 34 open cases. None of the four misconduct allegations had been closed.
+The database contained 200 complaints and feedback entries. Of these, 56.5% (113) were resolved and 26.5% (53) were closed (83.0% resolved or closed overall), while 9.5% (19) remained in progress and 7.5% (15) were referred..
 
 **Budget Performance**
 
-Approximately 92% of the budget was spent, leaving $6,890 unspent. Community awareness was the most under-spent activity, while operational costs exceeded the budget by $350.
+Approximately 90% of the budget was spent, leaving $5000 unspent. Community awareness was the most under-spent activity, while operational costs exceeded the budget by $350.
 
 ## 4. Site Comparison
 
